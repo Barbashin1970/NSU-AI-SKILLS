@@ -15,3 +15,8 @@ _ishodniki/
 
 # Готовые архивы навыков (zip/) в репозитории НУЖНЫ: их скачивают с GitHub
 # поштучно, без сборки. Пересобираются сценарием ./soberi-zip.sh.
+
+# Рабочие материалы и промежуточные сборки презентаций
+/analysis/create-google-pptx/
+/dist/create-google-pptx*
+/presentations/
